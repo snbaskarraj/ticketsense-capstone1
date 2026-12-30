@@ -2,7 +2,7 @@
 
 **Mini Capstone 1 · AI Forward Deployed Engineering (IIT Delhi × Varsity by InterviewBit), Cohort Oct '26**
 **Author:** Baskarraj S N
-**Notebook:** [`ReferenceNotebookForProject.ipynb`](ReferenceNotebookForProject.ipynb) (code, real outputs and written answers)
+**Notebook:** [`TicketSense_Assignment.ipynb`](TicketSense_Assignment.ipynb) (code, real outputs and written answers)
 
 > **Please read first:** Groq's free plan now allows only 100 requests per model per day, so the final TEST comparison
 > covers **3 of 60 tickets**. I raised this in **Discord ticket-0045** and went with **Option 1**, as the TA recommended.
@@ -104,7 +104,7 @@ customer message
 
 ### Option A: Google Colab (recommended)
 
-1. Download `ReferenceNotebookForProject.ipynb` from this repository.
+1. Download `TicketSense_Assignment.ipynb` from this repository.
 2. Go to [colab.research.google.com](https://colab.research.google.com) and choose **File › Upload notebook**.
 3. Click the **key icon** in the left sidebar, then **Add new secret**:
    - Name: `GROQ_API_KEY` (exactly, in capitals)
